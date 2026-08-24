@@ -1,4 +1,4 @@
-// ShowUp.fit — shared site behavior. No dependencies, no build step.
+// ShowUp — shared site behavior. No dependencies, no build step.
 (function () {
   "use strict";
 
@@ -52,5 +52,38 @@
   var yearEl = document.getElementById("year");
   if (yearEl) {
     yearEl.textContent = new Date().getFullYear();
+  }
+
+  // Beta access modal — intercepts "Join on WhatsApp" style CTAs
+  var modal = document.getElementById("beta-modal");
+  if (modal) {
+    var openModal = function (e) {
+      e.preventDefault();
+      modal.classList.add("open");
+    };
+    var closeModal = function () {
+      modal.classList.remove("open");
+    };
+
+    document.querySelectorAll(".whatsapp-cta").forEach(function (el) {
+      el.addEventListener("click", openModal);
+    });
+
+    var closeBtn = document.getElementById("beta-modal-close");
+    if (closeBtn) {
+      closeBtn.addEventListener("click", closeModal);
+    }
+
+    modal.addEventListener("click", function (e) {
+      if (e.target === modal) {
+        closeModal();
+      }
+    });
+
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape") {
+        closeModal();
+      }
+    });
   }
 })();

@@ -1,5 +1,5 @@
 /* ==========================================================================
-   ShowUp.fit — design system
+   ShowUp — design system
    White, minimal, Apple-native. Color only where money moves.
    ========================================================================== */
 
@@ -896,4 +896,101 @@ p {
 .reveal.in-view {
   opacity: 1;
   transform: translateY(0);
+}
+
+/* ---------- beta access modal ---------- */
+
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  z-index: 300;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.22s var(--ease), visibility 0.22s var(--ease);
+}
+
+.modal-overlay.open {
+  opacity: 1;
+  visibility: visible;
+}
+
+.modal-card {
+  background: var(--bg);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border);
+  max-width: 420px;
+  width: 100%;
+  padding: 34px 28px 28px;
+  position: relative;
+  transform: translateY(10px) scale(0.98);
+  transition: transform 0.22s var(--ease);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.18);
+}
+
+.modal-overlay.open .modal-card {
+  transform: translateY(0) scale(1);
+}
+
+.modal-close {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: none;
+  background: var(--bg-alt);
+  color: var(--text-secondary);
+  font-size: 1.2rem;
+  line-height: 1;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.15s var(--ease), color 0.15s var(--ease);
+}
+
+.modal-close:hover {
+  background: var(--border);
+  color: var(--text);
+}
+
+.modal-card h3 {
+  font-size: 1.25rem;
+  margin-bottom: 10px;
+  padding-right: 20px;
+}
+
+.modal-desc {
+  font-size: 0.92rem;
+  margin-bottom: 22px;
+}
+
+.modal-contacts {
+  border-top: 1px solid var(--border);
+}
+
+.modal-contact-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.modal-contact-row:last-child {
+  border-bottom: none;
+}
+
+.modal-contact-number {
+  font-weight: 600;
+  font-size: 0.98rem;
 }

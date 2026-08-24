@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Contact — ShowUp.fit</title>
-<meta name="description" content="ShowUp.fit is built by two student founders based in Chennai, India. Reach us at contact@showup.fit.">
+<title>Contact — ShowUp</title>
+<meta name="description" content="ShowUp is built by two student founders based in Chennai, India. Reach us at contact@showup.fit.">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><circle cx=%2250%22 cy=%2250%22 r=%2248%22 fill=%22%231D1D1F%22/><text x=%2250%22 y=%2266%22 font-size=%2260%22 text-anchor=%22middle%22 fill=%22%23fff%22 font-family=%22Arial%22>S</text></svg>">
 <link rel="stylesheet" href="css/style.css">
 </head>
@@ -12,7 +12,7 @@
 
 <header class="site-header">
   <div class="wrap nav">
-    <a href="index.html" class="brand"><span class="brand-dot"></span>ShowUp.fit</a>
+    <a href="index.html" class="brand"><span class="brand-dot"></span>ShowUp</a>
     <nav class="nav-links">
       <a href="index.html#how-it-works">How it works</a>
       <a href="pricing.html">Pricing</a>
@@ -20,7 +20,7 @@
     </nav>
     <div class="nav-right">
       <a href="pricing.html" class="btn btn-secondary btn-sm">See pricing</a>
-      <a href="https://wa.me/910000000000" class="btn btn-primary btn-sm" target="_blank" rel="noopener">Join on WhatsApp</a>
+      <a href="https://wa.me/91701075670" class="btn btn-primary btn-sm whatsapp-cta" target="_blank" rel="noopener">Join on WhatsApp</a>
     </div>
     <button class="nav-toggle" aria-label="Toggle menu"><span></span></button>
   </div>
@@ -28,7 +28,7 @@
     <a href="index.html#how-it-works">How it works</a>
     <a href="pricing.html">Pricing</a>
     <a href="contact.html">Contact</a>
-    <a href="https://wa.me/910000000000" class="btn btn-primary btn-block" target="_blank" rel="noopener">Join on WhatsApp</a>
+    <a href="https://wa.me/91701075670" class="btn btn-primary btn-block whatsapp-cta" target="_blank" rel="noopener">Join on WhatsApp</a>
   </div>
 </header>
 
@@ -55,8 +55,12 @@
               <span class="value"><a href="mailto:contact@showup.fit">contact@showup.fit</a></span>
             </div>
             <div class="contact-row">
-              <span class="label">WhatsApp</span>
-              <span class="value"><a href="https://wa.me/910000000000" target="_blank" rel="noopener">Message the bot directly</a></span>
+              <span class="label">WhatsApp (beta)</span>
+              <span class="value tnum"><a href="https://wa.me/91701075670" target="_blank" rel="noopener">701-075-670</a></span>
+            </div>
+            <div class="contact-row">
+              <span class="label">WhatsApp (beta)</span>
+              <span class="value tnum"><a href="https://wa.me/919500665712" target="_blank" rel="noopener">950-066-5712</a></span>
             </div>
             <div class="contact-row">
               <span class="label">Based in</span>
@@ -94,7 +98,7 @@
         <h2>Prefer to just try it?</h2>
         <p>Skip the email and message the bot — the first month is free.</p>
         <div class="hero-ctas">
-          <a href="https://wa.me/910000000000" class="btn btn-primary" target="_blank" rel="noopener">Join on WhatsApp</a>
+          <a href="https://wa.me/91701075670" class="btn btn-primary whatsapp-cta" target="_blank" rel="noopener">Join on WhatsApp</a>
         </div>
       </div>
     </div>
@@ -106,7 +110,7 @@
   <div class="wrap">
     <div class="footer-top">
       <div class="footer-brand">
-        <a href="index.html" class="brand"><span class="brand-dot"></span>ShowUp.fit</a>
+        <a href="index.html" class="brand"><span class="brand-dot"></span>ShowUp</a>
         <p>A WhatsApp fitness accountability bot built by two students in
           Chennai. Currently in limited beta at SRM Chennai.</p>
       </div>
@@ -115,7 +119,7 @@
           <h4>Product</h4>
           <a href="index.html#how-it-works">How it works</a>
           <a href="pricing.html">Pricing</a>
-          <a href="https://wa.me/910000000000" target="_blank" rel="noopener">Join on WhatsApp</a>
+          <a href="https://wa.me/91701075670" target="_blank" rel="noopener" class="whatsapp-cta">Join on WhatsApp</a>
         </div>
         <div class="footer-col">
           <h4>Legal</h4>
@@ -131,11 +135,30 @@
       </div>
     </div>
     <div class="footer-bottom">
-      <span>© <span id="year">2026</span> ShowUp.fit. All rights reserved.</span>
+      <span>© <span id="year">2026</span> ShowUp. All rights reserved.</span>
       <span>Made in Chennai, India.</span>
     </div>
   </div>
 </footer>
+
+<div class="modal-overlay" id="beta-modal" role="dialog" aria-modal="true" aria-labelledby="beta-modal-title">
+  <div class="modal-card">
+    <button class="modal-close" id="beta-modal-close" aria-label="Close">&times;</button>
+    <p class="eyebrow">Currently in beta</p>
+    <h3 id="beta-modal-title">We're testing with a small group right now</h3>
+    <p class="modal-desc">ShowUp isn't public yet — message one of us directly on WhatsApp and we'll get you set up.</p>
+    <div class="modal-contacts">
+      <div class="modal-contact-row">
+        <span class="modal-contact-number tnum">701-075-670</span>
+        <a class="btn btn-primary btn-sm" href="https://wa.me/91701075670" target="_blank" rel="noopener">Message</a>
+      </div>
+      <div class="modal-contact-row">
+        <span class="modal-contact-number tnum">950-066-5712</span>
+        <a class="btn btn-primary btn-sm" href="https://wa.me/919500665712" target="_blank" rel="noopener">Message</a>
+      </div>
+    </div>
+  </div>
+</div>
 
 <script src="js/main.js"></script>
 </body>
