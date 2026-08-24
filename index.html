@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ShowUp.fit — Put your money where your workout is</title>
+<meta name="description" content="ShowUp is a WhatsApp-based fitness accountability bot. Pay a refundable ₹300 deposit, check in daily, and let real money keep you honest. Built for SRM Chennai.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><circle cx=%2250%22 cy=%2250%22 r=%2248%22 fill=%22%231D1D1F%22/><text x=%2250%22 y=%2266%22 font-size=%2260%22 text-anchor=%22middle%22 fill=%22%23fff%22 font-family=%22Arial%22>S</text></svg>">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav">
+    <a href="index.html" class="brand"><span class="brand-dot"></span>ShowUp.fit</a>
+    <nav class="nav-links">
+      <a href="index.html#how-it-works">How it works</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="nav-right">
+      <a href="pricing.html" class="btn btn-secondary btn-sm">See pricing</a>
+      <!-- TODO: replace with the real WhatsApp Business number before launch -->
+      <a href="https://wa.me/910000000000" class="btn btn-primary btn-sm" target="_blank" rel="noopener">Join on WhatsApp</a>
+    </div>
+    <button class="nav-toggle" aria-label="Toggle menu"><span></span></button>
+  </div>
+  <div class="nav-mobile wrap">
+    <a href="index.html#how-it-works">How it works</a>
+    <a href="pricing.html">Pricing</a>
+    <a href="contact.html">Contact</a>
+    <a href="https://wa.me/910000000000" class="btn btn-primary btn-block" target="_blank" rel="noopener">Join on WhatsApp</a>
+  </div>
+</header>
+
+<main>
+
+  <!-- ================= HERO ================= -->
+  <section class="hero">
+    <div class="wrap">
+      <p class="eyebrow">WhatsApp fitness accountability · SRM Chennai</p>
+      <h1>Put your money<br>where your workout is.</h1>
+      <p class="lede">₹300 refundable deposit. A month free. Then every week you either
+        earn credit for showing up, or you forfeit cash for ghosting. No app to
+        download — just WhatsApp, and a bot that actually remembers who you are.</p>
+      <div class="hero-ctas">
+        <a href="https://wa.me/910000000000" class="btn btn-primary" target="_blank" rel="noopener">Join on WhatsApp</a>
+        <a href="pricing.html" class="btn btn-secondary">See how pricing works</a>
+      </div>
+      <p class="hero-note">No card required to look around. Deposit is only collected when you commit.</p>
+    </div>
+  </section>
+
+  <!-- ================= LEDGER MECHANIC ================= -->
+  <section class="wrap reveal">
+    <div class="ledger-card">
+      <div class="ledger-head">
+        <div>
+          <div class="ledger-head-title">This week's settlement</div>
+          <div class="ledger-head-sub">Committed: Mon / Wed / Fri / Sat</div>
+        </div>
+        <div class="ledger-head-sub tnum">Week 7</div>
+      </div>
+
+      <div class="ledger-row">
+        <div class="ledger-day">Mon <span class="ledger-status">— leg day, photo verified</span></div>
+        <div class="ledger-amount credit tnum">+₹10</div>
+      </div>
+      <div class="ledger-row">
+        <div class="ledger-day">Wed <span class="ledger-status">— run screenshot synced</span></div>
+        <div class="ledger-amount credit tnum">+₹10</div>
+      </div>
+      <div class="ledger-row">
+        <div class="ledger-day">Fri <span class="ledger-status">— no check-in</span></div>
+        <div class="ledger-amount neutral tnum">—</div>
+      </div>
+      <div class="ledger-row">
+        <div class="ledger-day">Sat <span class="ledger-status">— no check-in, 3rd miss this week</span></div>
+        <div class="ledger-amount forfeit tnum">−₹50</div>
+      </div>
+
+      <div class="ledger-foot">
+        <div class="ledger-foot-label">Net this week</div>
+        <div class="ledger-foot-value tnum">−₹30</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= HOW IT WORKS ================= -->
+  <section class="section" id="how-it-works">
+    <div class="wrap">
+      <div class="section-header reveal">
+        <p class="eyebrow">How it works</p>
+        <h2>Four steps. One thread. No app.</h2>
+      </div>
+
+      <div class="steps-grid reveal">
+        <div class="step">
+          <div class="step-number tnum">01</div>
+          <h3>Deposit &amp; commit</h3>
+          <p>Pay a ₹300 refundable deposit, get a free month of Pro, and tell the
+            bot which days you're actually going to show up.</p>
+        </div>
+        <div class="step">
+          <div class="step-number tnum">02</div>
+          <h3>Check in daily</h3>
+          <p>Send a workout photo, an Apple/Samsung Fitness screenshot, or just a
+            peace sign. The bot reads it and logs it — no manual forms.</p>
+        </div>
+        <div class="step">
+          <div class="step-number tnum">03</div>
+          <h3>Get coached</h3>
+          <p>Personalized diet plans, Tanglish banter, and reminders that sound
+            like a demanding friend, not a push notification.</p>
+        </div>
+        <div class="step">
+          <div class="step-number tnum">04</div>
+          <h3>Weekly settle</h3>
+          <p>Hit your committed days: +₹10 credit. Miss 3 or more in a week:
+            −₹50 forfeit. The bot remembers everything, every week.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= WHY IT WORKS ================= -->
+  <section class="section section-alt section-border">
+    <div class="wrap">
+      <div class="section-header reveal">
+        <p class="eyebrow">Why this actually works</p>
+        <h2>Motivation fades. Loss aversion doesn't.</h2>
+      </div>
+
+      <div class="feature-grid reveal">
+        <div class="feature">
+          <h3>Real money, real stakes</h3>
+          <p>₹50 isn't life-changing — but losing money you already put down
+            hurts more than any streak counter ever will. That's the whole
+            mechanic.</p>
+        </div>
+        <div class="feature">
+          <h3>It talks like a friend</h3>
+          <p>Tanglish, memory of your history, a tone that nags a little. Not a
+            generic "don't forget to log your workout" notification.</p>
+        </div>
+        <div class="feature">
+          <h3>Zero setup friction</h3>
+          <p>No app to install, no account to remember. If you have WhatsApp,
+            you have ShowUp. That's the entire onboarding.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PRICING PREVIEW ================= -->
+  <section class="section">
+    <div class="wrap">
+      <div class="section-header reveal">
+        <p class="eyebrow">Pricing</p>
+        <h2>Free for a month. Cheap after that.</h2>
+      </div>
+
+      <div class="pricing-grid reveal">
+        <div class="price-card">
+          <div class="price-tier">Basic</div>
+          <div><span class="price-amount tnum">₹150</span> <span class="price-period">/ month</span></div>
+          <p class="price-desc">Fitness tracking and the core check-in mechanic.</p>
+          <ul class="price-features">
+            <li><span class="check">✓</span> Daily WhatsApp check-ins</li>
+            <li><span class="check">✓</span> Weekly credit / forfeit settlement</li>
+            <li><span class="check">✓</span> Minimal diet suggestions</li>
+          </ul>
+          <a href="pricing.html" class="btn btn-secondary btn-block">Compare plans</a>
+        </div>
+
+        <div class="price-card featured">
+          <span class="price-card-badge">Most committed</span>
+          <div class="price-tier">Advanced</div>
+          <div><span class="price-amount tnum">₹350</span> <span class="price-period">/ month</span></div>
+          <p class="price-desc">Full coaching, deeper diet plans, constant check-ins.</p>
+          <ul class="price-features">
+            <li><span class="check">✓</span> Everything in Basic</li>
+            <li><span class="check">✓</span> Constant motivational check-ins</li>
+            <li><span class="check">✓</span> Personalized, evolving diet coaching</li>
+          </ul>
+          <a href="pricing.html" class="btn btn-primary btn-block">Compare plans</a>
+        </div>
+
+        <div class="price-card">
+          <div class="price-tier">Deposit</div>
+          <div><span class="price-amount tnum">₹300</span> <span class="price-period">refundable</span></div>
+          <p class="price-desc">Held on signup, returned on cancellation.</p>
+          <ul class="price-features">
+            <li><span class="check">✓</span> 1 month free trial included</li>
+            <li><span class="check">✓</span> Refunded in 5–7 business days</li>
+            <li><span class="check">✓</span> Minus any forfeits already incurred</li>
+          </ul>
+          <a href="refunds.html" class="btn btn-secondary btn-block">Refund policy</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CTA ================= -->
+  <section class="section">
+    <div class="wrap">
+      <div class="cta-banner reveal">
+        <h2>Stop planning to start Monday.</h2>
+        <p>Message the bot, put down ₹300, and let the first free month prove
+          whether this works for you.</p>
+        <div class="hero-ctas">
+          <a href="https://wa.me/910000000000" class="btn btn-primary" target="_blank" rel="noopener">Join on WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="index.html" class="brand"><span class="brand-dot"></span>ShowUp.fit</a>
+        <p>A WhatsApp fitness accountability bot built by two students in
+          Chennai. Currently in limited beta at SRM Chennai.</p>
+      </div>
+      <div class="footer-cols">
+        <div class="footer-col">
+          <h4>Product</h4>
+          <a href="index.html#how-it-works">How it works</a>
+          <a href="pricing.html">Pricing</a>
+          <a href="https://wa.me/910000000000" target="_blank" rel="noopener">Join on WhatsApp</a>
+        </div>
+        <div class="footer-col">
+          <h4>Legal</h4>
+          <a href="terms.html">Terms</a>
+          <a href="privacy.html">Privacy</a>
+          <a href="refunds.html">Refunds</a>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <a href="contact.html">Contact</a>
+          <a href="mailto:contact@showup.fit">contact@showup.fit</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year">2026</span> ShowUp.fit. All rights reserved.</span>
+      <span>Made in Chennai, India.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
